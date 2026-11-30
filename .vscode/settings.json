@@ -3,5 +3,6 @@
     // "editor.hover.enabled": true,
     // "workbench.startupEditor": "none",
     // "explorer.compactFolders": false,
+    "git.decorations.enabled": true
 
 }
